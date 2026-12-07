@@ -149,7 +149,7 @@ input[type=range]{flex:1;min-width:0;accent-color:var(--accent)}
       return;
     }
     var a=Math.floor(t/c), p=Math.round(a/n);
-    impSentence.innerHTML=a.toLocaleString('en-US')+' '+(a===1?'household':'households')+' will receive assistance, resulting in about <b>'+p.toLocaleString('en-US')+' '+(p===1?'household':'households')+' prevented</b> from entering into homelessness';
+    impSentence.innerHTML=a.toLocaleString('en-US')+' '+(a===1?'household':'households')+' assisted, resulting in about <b>'+p.toLocaleString('en-US')+' '+(p===1?'household':'households')+' prevented</b> from entering into homelessness';
     impMath.textContent=a.toLocaleString('en-US')+' ÷ '+n.toLocaleString('en-US')+' (households needed to treat) = '+p.toLocaleString('en-US')+', rounded to a whole household.';
   }
   function updateActive(){btns.forEach(function(x){x.classList.toggle('on',Math.abs(state.a-+x.dataset.a)<1e-9&&Math.abs(state.b-+x.dataset.b)<1e-9);});}
